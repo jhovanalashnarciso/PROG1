@@ -39,3 +39,4 @@ void categBMI(float bmi) {
         printf("Category: Obese");
     }
 }
+
